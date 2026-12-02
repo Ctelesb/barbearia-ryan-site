@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Ryan du Corte | Barbearia &amp; Especialista em Nevou</title>
+    <meta name="description" content="Barbearia em Ribeirópolis-SE. Degradê, corte social, barba, freestyle e Nevou. Agende pelo WhatsApp.">
+    <meta name="theme-color" content="#111111">
+    <meta property="og:title" content="Ryan du Corte | Barbearia">
+    <meta property="og:description" content="Especialista em Nevou e degradês de alta precisão.">
+    <meta property="og:image" content="assets/ryan.png"><!-- foto da prévia ao compartilhar o link. Troque pelo nome da sua foto do topo (ao publicar, o ideal é o endereço completo https://...) -->
+
+    <!-- ============================================================
+         GUIA RÁPIDO: ONDE COLOCAR AS FOTOS E O VÍDEO
+         ------------------------------------------------------------
+         As fotos ficam AQUI no HTML. Procure (Ctrl+F) por "TROQUE AQUI": cada foto tem um aviso
+         e um  src="assets/nome-da-foto.png"  logo abaixo. Troque só o nome dentro das aspas.
+
+         - Copie as fotos para a pasta "assets" (ao lado deste index.html) e escreva o nome do arquivo.
+         - Use nomes SIMPLES, sem espaços e sem acentos (ex.: quem-e-ryan.png). A lista completa está em assets/LEIA-ME.txt.
+         - NÃO cole o caminho completo do computador (c:\Users\...). Use  assets/nome.png
+           (se colar, o site corrige sozinho, mas o arquivo precisa estar dentro de "assets").
+         - O Windows esconde a extensão: "foto.png" pode ser "foto.png.png". Ative "Extensões de nomes de
+           arquivos" no Explorador (aba Exibir) para ver o nome real. O site tenta as variações
+           (.png.png, .jpg, .jpeg, .webp) automaticamente.
+         - NUNCA use c:\Users\... : esse caminho só existe no seu computador e some no celular do cliente.
+         - Se uma foto não for encontrada, aparece um fundo liso no lugar e o console do navegador
+           (tecla F12) avisa qual arquivo está faltando.
+         - Story (fotos do espaço): para adicionar uma foto, copie um bloco <figure class="story-slide"> inteiro.
+
+         LINKS (WhatsApp, Instagram, endereço) ficam no bloco CONFIG, no começo do arquivo script.js.
+
+         Tamanhos ideais: serviços 3:4 (600x800) · topo 3:4 (900x1200) · Nevou 1:1 (1000x1000)
+                          vídeo e story 9:16. Comprima as fotos (squoosh.app) para menos de 300 KB.
+         ============================================================ -->
+
+    <!-- Fontes: Anton (títulos e logo), Barlow Condensed (botões e rótulos), Manrope (textos), Permanent Marker (só a assinatura "du corte") -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+    <!-- Liga os efeitos de rolagem (só se o aparelho permitir animações) -->
+    <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');</script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111111'/><text x='50' y='68' font-size='56' text-anchor='middle'>✂️</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ÍCONES (desenhados 1 vez e reutilizados com <use href="#nome">) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+        <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+        <symbol id="i-nav" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-vol" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+        <symbol id="i-mute" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></symbol>
+    </svg>
+
+    <!-- Tela de abertura (~1,5 s), só CSS -->
+    <div class="splash" aria-hidden="true">
+        <span class="logo"><span class="logo-main">RYAN</span><span class="logo-sub">du corte</span></span>
+    </div>
+
+    <!-- Barra de progresso de rolagem + barra de topo que aparece depois do Hero (controladas pelo script.js) -->
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="topbar">
+        <a href="#" class="logo logo-sm" aria-label="Voltar ao topo"><span class="logo-main">RYAN</span><span class="logo-sub">du corte</span></a>
+        <!-- LINK: data-link="instagram" é preenchido pelo CONFIG do script.js -->
+        <a href="https://www.instagram.com/ryanducorte01/" data-link="instagram" target="_blank" rel="noopener" class="topbar-ig" aria-label="Instagram do Ryan"><svg class="ico ico-line"><use href="#i-ig"/></svg></a>
+    </header>
+
+    <!-- Botão flutuante do WhatsApp. data-wa="mensagem" = texto que já vai escrito na conversa -->
+    <a href="#" data-wa="Olá! Gostaria de agendar um horário." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Agendar via WhatsApp">
+        <svg class="ico ico-fill"><use href="#i-wa"/></svg>
+    </a>
+
+    <div class="site"><!-- moldura de celular (480px máx.) -->
+    <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+        <div class="hero-image-wrapper">
+            <!-- FOTO DO TOPO · vertical 3:4 · TROQUE AQUI o nome em src ▼ -->
+            <img src="c:\Users\Clara\OneDrive\Imagens\ryan.png.png" alt="Ryan du Corte, barbeiro, posando no estúdio" class="hero-img" fetchpriority="high" decoding="async">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="tag">BARBEARIA</span>
+            <!-- Nome grande: a foto fica no mesmo lugar, o nome sobe só um pouco sobre o degradê da base -->
+            <h1 class="hero-name"><span class="hero-name-main">RYAN</span><span class="hero-name-sub">du corte</span></h1>
+            <p>Especialista em Nevou, degradês de alta precisão e cortes que definem presença e estilo urbano.</p>
+            <a href="#" data-wa="Olá! Vim pelo site e quero agendar um horário." target="_blank" rel="noopener" class="btn btn-primary">
+                <svg class="ico ico-fill"><use href="#i-wa"/></svg> Agendar pelo WhatsApp
+            </a>
+            <div class="quick-row">
+                <a href="https://www.instagram.com/ryanducorte01/" data-link="instagram" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="ico ico-line"><use href="#i-ig"/></svg> Instagram</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ver.+Silveira+Dantas%2C+Ribeir%C3%B3polis+-+SE%2C+49530-000" data-link="maps" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="ico ico-line"><use href="#i-nav"/></svg> Como chegar</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>DEGRADÊ ✦ NEVOU ✦ BARBA ✦ FREESTYLE ✦ CORTE SOCIAL ✦ </span>
+            <span>DEGRADÊ ✦ NEVOU ✦ BARBA ✦ FREESTYLE ✦ CORTE SOCIAL ✦ </span>
+        </div>
+    </div>
+
+    <!-- ===================== 01 · SOBRE ===================== -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">01 · SOBRE</span>
+                <h2 class="section-title">QUEM É O RYAN?</h2>
+            </div>
+            <div class="about-card">
+                <div class="about-img-box">
+                    <!-- FOTO: FOTO DO RYAN · vertical · TROQUE AQUI · TROQUE AQUI o nome em src ▼ -->
+                    <img src="c:\Users\Clara\OneDrive\Imagens\quem-e-ryan.png.png" alt="Ryan du Corte, proprietário da barbearia" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <p>À frente do estúdio, Ryan combina a cultura urbana do corte ao profissionalismo de alta performance. Referência em transformar visuais na cadeira e ensinar a técnica fora dela.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 02 · SERVIÇOS (carrossel horizontal) ===================== -->
+    <section id="servicos" class="section section-alt">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">02 · SERVIÇOS</span>
+                <h2 class="section-title">O QUE FAZEMOS</h2>
+            </div>
+            <div class="cards-grid">
+                <!-- Para adicionar um serviço: copie um bloco <div class="card"> inteiro e mude foto e textos -->
+                <div class="card">
+                    <!-- FOTO: SERVIÇO DEGRADÊ · vertical 3:4 · TROQUE AQUI o nome em src ▼ -->
+                    <img src="c:\Users\Clara\OneDrive\Imagens\Screenshots\degrade.png.png" alt="Corte degradê" loading="lazy">
+                    <div class="card-info"><h3>Degradê / Fade</h3><p>Disfarce limpo e alinhamento preciso na navalha.</p></div>
+                </div>
+                <div class="card">
+                    <!-- FOTO: SERVIÇO CORTE SOCIAL · TROQUE AQUI o nome em src ▼ -->
+                    <img src="c:\Users\Clara\OneDrive\Imagens\Screenshots\social.png.png" alt="Corte social" loading="lazy">
+                    <div class="card-info"><h3>Corte Social</h3><p>Alinhamento clássico e moderno para o dia a dia.</p></div>
+                </div>
+                <div class="card">
+                    <!-- FOTO: SERVIÇO BARBA · TROQUE AQUI o nome em src ▼ -->
+                    <img src="c:\Users\Clara\OneDrive\Imagens\barba.png.png" alt="Barba modelada" loading="lazy">
+                    <div class="card-info"><h3>Barba</h3><p>Modelagem com toalha quente e alinhamento.</p></div>
+                </div>
+                <div class="card">
+                    <!-- FOTO: SERVIÇO FREESTYLE · TROQUE AQUI o nome em src ▼ -->
+                    <img src="c:\Users\Clara\OneDrive\Imagens\Screenshots\freestyle.png.png" alt="Freestyle na navalha" loading="lazy">
+                    <div class="card-info"><h3>Freestyle</h3><p>Desenhos e traços personalizados na navalha.</p></div>
+                </div>
+                <div class="card">
+                    <!-- FOTO: SERVIÇO NEVOU · TROQUE AQUI o nome em src ▼ -->
+                    <img src="c:\Users\Clara\OneDrive\Imagens\Screenshots\nevou-servico.png.png" alt="Nevou platinado" loading="lazy">
+                    <div class="card-info"><h3>Nevou</h3><p>Platinado profissional sem agredir os fios.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 03 · NEVOU ===================== -->
+    <section id="nevou" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">03 · REFERÊNCIA EM QUÍMICA</span>
+                <h2 class="section-title">ESPECIALISTA EM NEVOU</h2>
+            </div>
+            <p class="lead">Platinado uniforme, química executada com técnica e segurança absoluta.</p>
+
+            <!-- Antes e depois: só aparece se o arquivo do "antes" existir na pasta assets. Sem ela, aparece a foto simples logo abaixo. -->
+            <div class="compare" hidden role="slider" tabindex="0" aria-label="Comparar antes e depois do Nevou" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                <!-- FOTO: NEVOU "DEPOIS" · quadrada 1:1 · TROQUE AQUI o nome em src ▼ -->
+                <img class="compare-after" src="assets/nevou-destaque.png" alt="Depois: cabelo com Nevou" loading="lazy">
+                <!-- FOTO: NEVOU "ANTES" (opcional) · quadrada 1:1 · TROQUE AQUI o nome em src ▼ -->
+                <img class="compare-before" src="assets/nevou-antes.jpg" alt="Antes: cabelo natural" loading="lazy">
+                <span class="compare-tag compare-tag-l">ANTES</span>
+                <span class="compare-tag compare-tag-r">DEPOIS</span>
+                <span class="compare-line"><i>‹ ›</i></span>
+            </div>
+            <div class="specialist-img">
+                <!-- (mesma foto da MÍDIA 08, usada quando não há "antes") -->
+                <img src="c:\Users\Clara\OneDrive\Imagens\Screenshots\nevou-destaque.png.png" alt="Corte Nevou de alto padrão" loading="lazy">
+            </div>
+
+            <div class="course-callout">
+                <h3>CURSOS &amp; MENTORIAS</h3>
+                <p>Aprenda a dominar o Nevou com quem é especialista no assunto.</p>
+                <a href="#" data-wa="Olá! Tenho interesse nos cursos de Nevou." target="_blank" rel="noopener" class="btn btn-primary">
+                    <svg class="ico ico-fill"><use href="#i-wa"/></svg> Saiba mais sobre Cursos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 04 · NOSSO ESPAÇO (vídeo + story) ===================== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">04 · NOSSO ESPAÇO</span>
+                <h2 class="section-title">AQUI SUA EXPERIÊNCIA COMEÇA ANTES DO CORTE</h2>
+            </div>
+
+            <!-- Vídeo: muted + playsinline permitem tocar sozinho no celular/Instagram -->
+            <div class="video-card">
+                <!-- VÍDEO (src) e CAPA (poster) · TROQUE AQUI os nomes em src e poster ▼ -->
+                <video muted loop playsinline preload="metadata" src="assets/ambiente.mp4" poster="assets/ambiente-poster.jpg" aria-label="Vídeo do ambiente da barbearia">
+                </video>
+                <span class="video-tag">TOUR PELO ESPAÇO</span>
+                <button class="video-sound" aria-label="Ligar o som"><svg class="ico ico-line"><use href="#i-mute"/></svg></button>
+            </div>
+
+            <!-- Story: cada <figure> é uma foto. Para adicionar, copie um bloco inteiro. As barrinhas de progresso são criadas sozinhas. -->
+            <div class="story" aria-roledescription="carrossel" aria-label="Fotos do espaço">
+                <div class="story-bars"></div>
+                <div class="story-slides">
+                    <!-- ▼ FOTOS DO STORY · vertical 9:16 · TROQUE AQUI o nome em src (e a legenda no figcaption) ▼ -->
+                    <figure class="story-slide is-active"><img src="c:\Users\Clara\OneDrive\Imagens\espaco-1.jpg.jpg" alt="Espaço da barbearia"><figcaption>O espaço</figcaption></figure>
+                    <figure class="story-slide"><img src="c:\Users\Clara\OneDrive\Imagens\espaco-2.jpg.png" alt="Bancada de atendimento" loading="lazy"><figcaption>Bancada de atendimento</figcaption></figure>
+                    <figure class="story-slide"><img src="c:\Users\Clara\OneDrive\Imagens\espaco-3.jpg.png" alt="Ambiente climatizado" loading="lazy"><figcaption>Ambiente climatizado</figcaption></figure>
+                    <figure class="story-slide"><img src="c:\Users\Clara\OneDrive\Imagens\espaco-4.jpg.png" alt="Bancada de bebidas" loading="lazy"><figcaption>Bancada de bebidas</figcaption></figure>
+                </div>
+                <button class="story-nav story-prev" aria-label="Foto anterior"></button>
+                <button class="story-nav story-next" aria-label="Próxima foto"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 05 · ONDE ESTAMOS ===================== -->
+    <section id="localizacao" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">05 · LOCALIZAÇÃO</span>
+                <h2 class="section-title">ONDE ESTAMOS</h2>
+            </div>
+            <div class="loc-card">
+                <svg class="ico ico-line loc-pin"><use href="#i-pin"/></svg>
+                <!-- ENDEREÇO (texto visível). O endereço usado no mapa fica no CONFIG do script.js -->
+                <address>Av. Ver. Silveira Dantas<br>Ribeirópolis · SE<br>CEP 49530-000</address>
+            </div>
+            <div class="btn-stack">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ver.+Silveira+Dantas%2C+Ribeir%C3%B3polis+-+SE%2C+49530-000" data-link="maps" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="ico ico-line"><use href="#i-nav"/></svg> Como chegar</a>
+                <a href="https://www.instagram.com/ryanducorte01/" data-link="instagram" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="ico ico-line"><use href="#i-ig"/></svg> Ver trabalhos no Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CHAMADA FINAL ===================== -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>SEU PRÓXIMO CORTE COMEÇA AQUI.</h2>
+            <a href="#" data-wa="Olá! Quero agendar um horário." target="_blank" rel="noopener" class="btn btn-invert">
+                <svg class="ico ico-fill"><use href="#i-wa"/></svg> Agendar pelo WhatsApp
+            </a>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo footer-logo"><span class="logo-main">RYAN</span><span class="logo-sub">du corte</span></div>
+            <p class="footer-desc">Além de um corte, uma experiência.</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/ryanducorte01/" data-link="instagram" target="_blank" rel="noopener"><svg class="ico ico-line"><use href="#i-ig"/></svg> Instagram</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ver.+Silveira+Dantas%2C+Ribeir%C3%B3polis+-+SE%2C+49530-000" data-link="maps" target="_blank" rel="noopener"><svg class="ico ico-line"><use href="#i-nav"/></svg> Como chegar</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ryan du Corte. Todos os direitos reservados.</p>
+            <!-- CRÉDITO: logo + nome bem pequenos. Para usar sua logo de verdade, troque o <svg> por:
+                 <img src="assets/telescode.png" alt="" height="14"> -->
+            <p class="credit">
+                Desenvolvido por
+                <svg class="credit-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
+                <strong>Telescode</strong>
+            </p>
+        </div>
+    </footer>
+    </div><!-- /.site -->
+
+    <script src="script.js" defer></script>
+</body>
+</html>
